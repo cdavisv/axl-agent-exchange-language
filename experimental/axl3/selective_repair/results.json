@@ -1,0 +1,176 @@
+{
+  "gemma": {
+    "tokenizer_sha256": "ab26b2add729e6f645bd869f228f14190a06615538f3be6f7786f33d13d78ad2",
+    "usage_source": "offline_full_text_tokenizer_not_model",
+    "totals": {
+      "8/1": {
+        "cases": 4,
+        "first": 1568,
+        "full_retry": 1576,
+        "selective_retry": 490,
+        "full_total": 3144,
+        "selective_total": 2058,
+        "selective_then_full_total": 3634
+      },
+      "8/4": {
+        "cases": 4,
+        "first": 1568,
+        "full_retry": 1576,
+        "selective_retry": 954,
+        "full_total": 3144,
+        "selective_total": 2522,
+        "selective_then_full_total": 4098
+      },
+      "8/8": {
+        "cases": 4,
+        "first": 1568,
+        "full_retry": 1576,
+        "selective_retry": 1576,
+        "full_total": 3144,
+        "selective_total": 3144,
+        "selective_then_full_total": 4720
+      },
+      "32/1": {
+        "cases": 4,
+        "first": 5262,
+        "full_retry": 5270,
+        "selective_retry": 490,
+        "full_total": 10532,
+        "selective_total": 5752,
+        "selective_then_full_total": 11022
+      },
+      "32/16": {
+        "cases": 4,
+        "first": 5262,
+        "full_retry": 5270,
+        "selective_retry": 2808,
+        "full_total": 10532,
+        "selective_total": 8070,
+        "selective_then_full_total": 13340
+      },
+      "32/32": {
+        "cases": 4,
+        "first": 5262,
+        "full_retry": 5270,
+        "selective_retry": 5270,
+        "full_total": 10532,
+        "selective_total": 10532,
+        "selective_then_full_total": 15802
+      },
+      "128/1": {
+        "cases": 4,
+        "first": 20040,
+        "full_retry": 20048,
+        "selective_retry": 488,
+        "full_total": 40088,
+        "selective_total": 20528,
+        "selective_then_full_total": 40576
+      },
+      "128/64": {
+        "cases": 4,
+        "first": 20040,
+        "full_retry": 20048,
+        "selective_retry": 10178,
+        "full_total": 40088,
+        "selective_total": 30218,
+        "selective_then_full_total": 50266
+      },
+      "128/128": {
+        "cases": 4,
+        "first": 20040,
+        "full_retry": 20048,
+        "selective_retry": 20048,
+        "full_total": 40088,
+        "selective_total": 40088,
+        "selective_then_full_total": 60136
+      }
+    }
+  },
+  "qwen": {
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "usage_source": "offline_full_text_tokenizer_not_model",
+    "totals": {
+      "8/1": {
+        "cases": 4,
+        "first": 1530,
+        "full_retry": 1538,
+        "selective_retry": 484,
+        "full_total": 3068,
+        "selective_total": 2014,
+        "selective_then_full_total": 3552
+      },
+      "8/4": {
+        "cases": 4,
+        "first": 1530,
+        "full_retry": 1538,
+        "selective_retry": 934,
+        "full_total": 3068,
+        "selective_total": 2464,
+        "selective_then_full_total": 4002
+      },
+      "8/8": {
+        "cases": 4,
+        "first": 1530,
+        "full_retry": 1538,
+        "selective_retry": 1538,
+        "full_total": 3068,
+        "selective_total": 3068,
+        "selective_then_full_total": 4606
+      },
+      "32/1": {
+        "cases": 4,
+        "first": 5122,
+        "full_retry": 5130,
+        "selective_retry": 484,
+        "full_total": 10252,
+        "selective_total": 5606,
+        "selective_then_full_total": 10736
+      },
+      "32/16": {
+        "cases": 4,
+        "first": 5122,
+        "full_retry": 5130,
+        "selective_retry": 2736,
+        "full_total": 10252,
+        "selective_total": 7858,
+        "selective_then_full_total": 12988
+      },
+      "32/32": {
+        "cases": 4,
+        "first": 5122,
+        "full_retry": 5130,
+        "selective_retry": 5130,
+        "full_total": 10252,
+        "selective_total": 10252,
+        "selective_then_full_total": 15382
+      },
+      "128/1": {
+        "cases": 4,
+        "first": 19518,
+        "full_retry": 19526,
+        "selective_retry": 484,
+        "full_total": 39044,
+        "selective_total": 20002,
+        "selective_then_full_total": 39528
+      },
+      "128/64": {
+        "cases": 4,
+        "first": 19518,
+        "full_retry": 19526,
+        "selective_retry": 9926,
+        "full_total": 39044,
+        "selective_total": 29444,
+        "selective_then_full_total": 48970
+      },
+      "128/128": {
+        "cases": 4,
+        "first": 19518,
+        "full_retry": 19526,
+        "selective_retry": 19526,
+        "full_total": 39044,
+        "selective_total": 39044,
+        "selective_then_full_total": 58570
+      }
+    }
+  }
+}
