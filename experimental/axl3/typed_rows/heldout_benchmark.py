@@ -12,13 +12,13 @@ HERE = Path(__file__).resolve().parent
 
 
 def run(tokenizer_path):
-    from tokenizers import Tokenizer
+    from token_measure import load_full_text_tokenizer
 
     raw = (HERE / "heldout-corpus.json").read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
     assert digest == (HERE / "heldout-corpus.sha256").read_text().strip()
     corpus = json.loads(raw)
-    tokenizer = Tokenizer.from_file(str(tokenizer_path))
+    tokenizer = load_full_text_tokenizer(tokenizer_path)
 
     def cost(s):
         return len(tokenizer.encode(s, add_special_tokens=False).ids)

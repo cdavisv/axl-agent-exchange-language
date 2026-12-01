@@ -88,12 +88,12 @@ def baseline_decode(wire, schema, domain=False):
 
 
 def run(path):
-    from tokenizers import Tokenizer
+    from token_measure import load_full_text_tokenizer
 
     raw = (HERE / "corpus.json").read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
     assert digest == (HERE / "corpus.sha256").read_text().strip()
-    tok = Tokenizer.from_file(str(path))
+    tok = load_full_text_tokenizer(path)
 
     def cost(s):
         return len(tok.encode(s, add_special_tokens=False).ids)
