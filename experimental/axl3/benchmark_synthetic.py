@@ -15,9 +15,9 @@ from delta import equal
 def run(tokenizer_path=None):
     tokenizer = None
     if tokenizer_path:
-        from tokenizers import Tokenizer
+        from token_measure import load_full_text_tokenizer
 
-        tokenizer = Tokenizer.from_file(str(tokenizer_path))
+        tokenizer = load_full_text_tokenizer(tokenizer_path)
 
     def cost(wire):
         return (
