@@ -27,6 +27,7 @@ PROFILES = [
     "shared_reference",
     "native_tools",
     "codec_switching",
+    "paired_handoff",
 ]
 
 if __name__ == "__main__":
