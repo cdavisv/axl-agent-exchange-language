@@ -27,6 +27,7 @@ PROFILES = [
     "shared_reference",
     "native_tools",
     "codec_switching",
+    "selective_repair",
     "paired_handoff",
 ]
 
