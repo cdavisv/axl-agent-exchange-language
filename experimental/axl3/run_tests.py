@@ -28,6 +28,7 @@ PROFILES = [
     "native_tools",
     "codec_switching",
     "selective_repair",
+    "paired_handoff",
 ]
 
 if __name__ == "__main__":
