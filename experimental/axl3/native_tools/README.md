@@ -45,3 +45,27 @@ python experimental/axl3/native_tools/diagnostic.py --tokenizer /path/to/local/t
 ```
 
 The 13 focused tests require only the standard library. Optional diagnostic token counting requires `tokenizers` and a locally supplied tokenizer, never downloaded by the script. The diagnostic verifies 228 exact adapter/native checks per tokenizer, and outputs every observation so totals can be independently recomputed. Existing v2 and core/default behavior are unchanged.
+
+## Full-input accounting and the next decision
+
+Active AXL3 studies ignore saved padding/truncation options when counting text.
+Those inference settings can otherwise turn distinct inputs into the same apparent
+length. This is a full-text metric, not a simulation of what a provider bills.
+The two pinned tokenizers had neither option enabled; their published summaries
+are unchanged. Archived v2 sources are intentionally preserved as historical evidence.
+
+On the 38 first turns the brief instruction saves just 1,026 input tokens
+on Gemma (38,753 versus 37,727), and 874 on Qwen (36,910 versus 36,036).
+One full replay of the largest brief input would cost 6,923 or 6,645 tokens,
+respectively. That single additional failure would erase the entire first-turn
+saving in that batch if the other arm did not need a retry. This is sensitivity
+analysis, not an observed failure, an output-token estimate or an inference run.
+
+The next useful experiment is a paired, model-generated handoff, not another
+serializer. Compare native named JSON, equally guarded compact JSON, and the
+host-pinned AXL adapter on fresh tasks. Keep model, tools, evidence, budgets
+and retry policy fixed; counterbalance format order and score outside the
+model runtime. Measure exact downstream task success first, then total actual
+input/output tokens per solved task including recovery. Log malformed calls,
+repair attempts, and unresolved tasks separately. Retain plain JSON where
+the typed contract does not buy reliability or lower end-to-end cost.

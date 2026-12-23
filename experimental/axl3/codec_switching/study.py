@@ -11,10 +11,10 @@ sys.path[:0] = [str(here), str(here.parent)]
 from benchmark import COMMON, PROFILE
 from typed_rows import encode, decode
 from axl3 import Schema, dump, load, pack, registry, unpack
-from tokenizers import Tokenizer
+from token_measure import load_full_text_tokenizer
 raw = (here / 'heldout-corpus.json').read_bytes()
 assert hashlib.sha256(raw).hexdigest() == (here / 'heldout-corpus.sha256').read_text().strip()
-tok = Tokenizer.from_file(str(a.tokenizer))
+tok = load_full_text_tokenizer(a.tokenizer)
 cost = lambda s: len(tok.encode(s, add_special_tokens=False).ids)
 canon = lambda x: json.dumps(x, sort_keys=True, ensure_ascii=True)
 obs = []

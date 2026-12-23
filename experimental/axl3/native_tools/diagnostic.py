@@ -18,8 +18,8 @@ def prompts(s):
     return {'baseline': full, 'concise_general': concise, 'brief_runtime': brief, 'specialized': specialized, 'native_tool': COMMON + 'TOOL=' + dump(tool_schema(s)) + '\n'}
 
 def run(path):
-    from tokenizers import Tokenizer
-    tok = Tokenizer.from_file(str(path))
+    from token_measure import load_full_text_tokenizer
+    tok = load_full_text_tokenizer(path)
     cost = lambda x: len(tok.encode(x, add_special_tokens=False).ids)
     raw = (ROOT / 'experimental/axl3/typed_rows/heldout-corpus.json').read_bytes()
     corpus = json.loads(raw)
